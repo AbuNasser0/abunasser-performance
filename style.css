@@ -1,0 +1,153 @@
+/* ------------------------------
+   إعدادات عامة
+------------------------------ */
+body {
+  margin: 0;
+  padding: 0;
+  background: #0a0a0f;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+/* ------------------------------
+   الهيدر + الشعار
+------------------------------ */
+header {
+  background: #0d0d12;
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #1a1a22;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  width: 45px;
+  height: 45px;
+  fill: #00eaff;
+}
+
+.logo-text {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #00eaff;
+  text-shadow: 0 0 10px #00eaff;
+}
+
+/* ------------------------------
+   روابط الهيدر
+------------------------------ */
+nav a {
+  margin-left: 20px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00eaff;
+  text-shadow: 0 0 10px #00eaff;
+}
+
+/* ------------------------------
+   قسم الهيرو
+------------------------------ */
+.hero {
+  padding: 80px 25px;
+  text-align: center;
+}
+
+.glow-text {
+  font-size: 3rem;
+  color: #00eaff;
+  text-shadow: 0 0 15px #00eaff, 0 0 30px #00eaff;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #cccccc;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* زر نيون */
+.btn-neon {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: #00eaff;
+  color: #000;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  box-shadow: 0 0 15px #00eaff;
+  transition: 0.3s;
+}
+
+.btn-neon:hover {
+  box-shadow: 0 0 25px #00eaff, 0 0 40px #00eaff;
+}
+
+/* ------------------------------
+   صفحات المنتجات
+------------------------------ */
+.page-title {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 2.2rem;
+  color: #00eaff;
+  text-shadow: 0 0 15px #00eaff;
+}
+
+.products-grid {
+  max-width: 1100px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 0 20px;
+}
+
+.product-card {
+  background: #111118;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #1a1a22;
+  text-align: center;
+  transition: 0.3s;
+}
+/* Hover Glow */
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #00eaff;
+}
+
+/* Fade + Slide Animation */
+@keyframes fadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.6s ease-out;
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
